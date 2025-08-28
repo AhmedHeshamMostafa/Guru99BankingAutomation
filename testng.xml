@@ -1,0 +1,10 @@
+<suite name="Guru99 Banking Automation">
+    <listeners>
+        <listener class-name="utils.ExtentTestNGListener"/>
+    </listeners>
+    <test name="testLogin">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+</suite>
