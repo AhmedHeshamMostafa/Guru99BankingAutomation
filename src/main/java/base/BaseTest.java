@@ -20,7 +20,7 @@ public class BaseTest {
 
     @BeforeMethod
     public LoginPage testMethodSetup(){
-        driver.get("http://www.demo.guru99.com/V4/");
+        driver.get("https://demo.guru99.com/V3/");
         return new LoginPage(driver);
     }
 

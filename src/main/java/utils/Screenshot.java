@@ -18,6 +18,10 @@ import javax.imageio.ImageIO;
 
 public class Screenshot {
 
+    private Screenshot(){
+        throw new IllegalStateException("Utility class");
+    }
+
     public static String takeScreenshot(WebDriver driver, ITestResult result, String testStatus) {
         String testData = "";
         if (result.getParameters() != null && result.getParameters().length > 0) {
